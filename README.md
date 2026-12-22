@@ -19,3 +19,5 @@ Gerekli kütüphane: DHT sensor library for ESPx
 ## Görseller
 ![Devre](devre.png)
 ![Grafik](grafik.png)
+
+[Simülasyonu çalıştır](https://wokwi.com/projects/484104635571837953)
