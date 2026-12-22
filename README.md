@@ -15,3 +15,7 @@ Wokwi simülasyonu.
 ## Çalıştırma
 Koddaki BURAYA_ANAHTAR yerine ThingSpeak Write API Key yazın.
 Gerekli kütüphane: DHT sensor library for ESPx
+
+## Görseller
+![Devre](devre.png)
+![Grafik](grafik.png)
